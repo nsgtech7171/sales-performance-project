@@ -20,7 +20,7 @@
 - `run.py`: runs the SQL cleaning and analysis
 - `sql/`: cleaning and analysis queries
 - `data/`: raw and clean data
-- `powerbi/measures.dax`: measures for the Power BI dashboard (in progress)
+
 
 ## How to run
 ```
