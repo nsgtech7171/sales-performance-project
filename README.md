@@ -22,10 +22,4 @@
 - `data/`: raw and clean data
 
 
-## How to run
-```
-pip install -r requirements.txt
-jupyter notebook sales_analysis.ipynb
-```
 
-![Charts](images/preview.png)
