@@ -1,4 +1,4 @@
-# Sales Performance Analysis (Python, SQL)
+# Sales Performance Analysis (Python, SQL, Power BI)
 
 **Business question:** Where do sales and profit come from, and what is eroding margin?
 
